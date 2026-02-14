@@ -1,0 +1,95 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: #111;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+}
+p {
+    margin: 0;
+    padding: 0;
+    justify-content: center;
+}
+.portrait {
+    position: relative;
+    width: 520px;
+    height: 700px;
+    background-image: url(image.jpg);
+    background-size: cover;
+    background-position: center;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.6), 0 0 0 1px rgba(255,255,255,0.03) inset;
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.portrait p {
+    /* poem-style block centered inside the portrait */
+    position: absolute;
+    margin: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 100%;
+    max-width: 450px;
+    padding: 30px 30px;
+    color: #ffffff;
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 18px;
+    line-height: 1.9;
+    text-align: center;
+    white-space: pre-wrap; /* preserve line breaks from the HTML */
+    background: rgba(0,0,0,0.36); /* subtle backdrop for readability */
+    border-radius: 15px;
+    backdrop-filter: blur(3px);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.4) inset;
+}
+
+.portrait h3 {
+    position: absolute;
+    top: 16px;
+    left: 16px;
+    right: 16px;
+    margin: 0;
+    padding: 8px 12px;
+    background: linear-gradient(90deg, rgba(0,0,0,0.55), rgba(255,255,255,0.02));
+    color: #ffffff;
+    font-size: 20px;
+    letter-spacing: 1px;
+    border-radius: 8px;
+    backdrop-filter: blur(4px);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.45);
+    z-index: 2;
+    text-align: center;
+}
+
+.portrait p {
+    position: absolute;
+    bottom: 0px;
+    left: 20px;
+    right: 16px;
+    margin: 0;
+    padding: 15px;
+    color: white;
+    text-align: center;
+    font-size: 14px;
+    line-height: 1.6;
+    text-shadow: 0 0 4px rgba(0,0,0,0.8);
+    background-image: inherit;
+    background-size: cover;
+    background-position: center;
+    -webkit-background-clip: text;
+    background-clip: text;
+    z-index: 2;
+    max-height: 70%;
+    overflow: hidden;
+}
+
+/* small responsive tweak */
+@media (max-width: 560px) {
+    .portrait { width: 90vw; height: 80vh; }
+    .portrait h3 { font-size: 18px; }
+    .portrait p { font-size: 13px; }
+}
